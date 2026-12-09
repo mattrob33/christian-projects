@@ -30,6 +30,7 @@ Project Name | Description | Languages | Frameworks | Supported Platforms
 [doubting-thomas-explorer](https://github.com/owenauch/doubting-thomas-explorer) | A set of scripts to explore the bible through cross references | Python | - | [API](https://github.com/owenauch/doubting-thomas-explorer#cross-reference-stepper)
 [Doxa MCP](https://github.com/The-Doxa-Way/doxa-mcp-schema) | Christian encouragement and Bible lookup MCP server for any AI assistant; three tools grounded in the Berean Standard Bible (public domain), with a free hosted endpoint | TypeScript | - | [API](https://doxa.app/mcp/v1)
 [Ezra Bible App](https://github.com/ezra-bible-app/ezra-bible-app) | A modern and user-friendly Bible app for desktops and tablets focussing on topical study | JavaScript | - | [Windows, MacOS, Ubuntu, Fedora](https://github.com/ezra-bible-app/ezra-bible-app/releases)
+[Gospelingo](https://github.com/open-scripture-systems/gospelingo-and-open-logos/tree/main/frontends/learn) | Web app for learning to read, speak and help translate Scripture in a new language; Japanese (Freedom Bible, public domain) and a draft Urdu unit | JavaScript | - | [Web](https://open-scripture-systems.github.io/learn/)
 [mBible](https://github.com/Appsmata/MasterBible-Desktop) | A high quality, visual, open source tool to give users access to the Holy Bible in English and Kiswahili | C++ | - | [Android, Windows](https://appsmata.com/mBible#download)
 [OpenBible](https://github.com/danzuep/OpenBible) | An open-source, cross platform Bible app for any public domain Bible in any language, written in C# MAUI for mobile and desktop, and a partial Blazor SPA for the web. | C# .NET | - | [Android](https://github.com/danzuep/OpenBible/releases/latest), [Web](https://danzuep.github.io/OpenBible/), any common platform.
 [Sword Drill](https://github.com/meichthys/sword_drill) | An application that displays verse text on screen when audio verse reference is spoken | Python | - | [Desktop](https://github.com/meichthys/sword_drill/releases)
@@ -81,6 +82,7 @@ Project Name | Description | Languages | Frameworks | Supported Platforms
 Project Name | Description | Languages | Frameworks | Supported Platforms
 --- | --- | :-: | :-: | :-:
 [GNT Reader](https://github.com/mattrob33/sblgnt-reader) | A digital reader's edition of the Greek New Testament | Kotlin | - | Android
+[Open Logos](https://github.com/open-scripture-systems/gospelingo-and-open-logos) | Greek and Hebrew word study, interlinear reader and study workspace built only from open data, with Japanese Bibles alongside; not affiliated with Logos Bible Software | Python, JavaScript | - | [Web](https://open-scripture-systems.github.io/workshop/)
 
 ### Prayer/Meditation
 
