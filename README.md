@@ -91,6 +91,7 @@ Project Name | Description | Languages | Frameworks | Supported Platforms
 Project Name | Description | Languages | Frameworks | Supported Platforms
 --- | --- | :-: | :-: | :-:
 [ArrowPrayer](https://github.com/ModularEnigma/ArrowPrayer) | A Discord bot to submit prayer requests for the community to pray for | JavaScript | - | [Discord](https://craftingforchrist.net/discord)
+[Rosary CLI](https://github.com/LiamKenneth/rosary-cli) | Terminal-based Rosary written in C with daily mystery selection and interactive bead tracking | C | - | CLI
  |  |  |  |
 
 \* Projects marked with an asterisk have been archived or abandoned.
