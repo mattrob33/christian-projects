@@ -36,6 +36,7 @@ Project Name | Description | Languages | Frameworks | Supported Platforms
 [Offline Bible Reference Normalizer](https://github.com/szj2ys/bible-reference-normalizer) | Offline English and simplified-Chinese Bible reference normalization to JSON Lines; 66-book map, chapter checks, and explicitly unchecked verse existence. Developed with AI assistance; no AI service at runtime. | Python | - | script
 [OpenBible](https://github.com/danzuep/OpenBible) | An open-source, cross platform Bible app for any public domain Bible in any language, written in C# MAUI for mobile and desktop, and a partial Blazor SPA for the web. | C# .NET | - | [Android](https://github.com/danzuep/OpenBible/releases/latest), [Web](https://danzuep.github.io/OpenBible/), any common platform.
 [Sword Drill](https://github.com/meichthys/sword_drill) | An application that displays verse text on screen when audio verse reference is spoken | Python | - | [Desktop](https://github.com/meichthys/sword_drill/releases)
+[Talk to Jesus](https://github.com/samuellawrentz/christai) | AI chat with biblical figures and Bible passage lookup | TypeScript | React, Elysia | [Web](https://talktojesustoday.com/)
 [Xiphos](https://github.com/crosswire/xiphos) | A Bible study tool written for Linux, UNIX, and Windows | Scheme | GTK | [Windows, Linux, Unix](https://xiphos.org/download/)
 
 ### Church Management
